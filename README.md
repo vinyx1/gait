@@ -5,6 +5,7 @@
 **See what changed on your bus trip.** Gait connects City of Toronto council decisions to one resident's own transit trip. Pick a route, your stops and a rider (a wheelchair user, a senior with a walker, or a shift worker), and Gait shows how each decision changes your walk and stops, before and after. It quotes the City's reports with page numbers, and helps you write to your councillor, 311 or the TTC.
 
 Built for FCI CIVIC Hack 2026: https://devpost.com/software/gait-o5ubxk
+
 Try it here: vinyx-gait.up.railway.app
 
 ## Run it locally
