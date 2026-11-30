@@ -6,7 +6,7 @@
 
 Built for FCI CIVIC Hack 2026: https://devpost.com/software/gait-o5ubxk
 
-Try it here: vinyx-gait.up.railway.app
+Try it here: https://vinyx-gait.up.railway.app
 
 ## Run it locally
 
